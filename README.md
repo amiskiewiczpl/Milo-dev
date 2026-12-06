@@ -12,8 +12,8 @@ Otwórz `index.html` w przeglądarce. Do działania obecnego szkieletu nie są p
 - `privacy.html` — robocza strona polityki prywatności
 - `404.html` — strona błędu GitHub Pages
 - `css/` — style
-- `js/` — interakcje menu
-- `assets/` — logo i zdjęcia
+- `js/` — interakcje menu i karuzele
+- `assets/` — logo, zdjęcia, certyfikaty PDF i ich podglądy
 
 Prywatne notatki projektowe są przechowywane poza katalogiem repozytorium i nie są publikowane na GitHubie.
 

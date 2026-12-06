@@ -146,12 +146,39 @@
         <section class="certificates" aria-labelledby="certificates-title">
           <p class="eyebrow">Rozwój zawodowy</p>
           <h3 id="certificates-title">Certyfikaty ze szkoleń</h3>
-          <ul class="certificates__list">
-            <li><a href="./assets/Kopia Certyfikat LTCA (17).pdf" target="_blank" rel="noopener">Certyfikat LTCA (17)</a></li>
-            <li><a href="./assets/Kopia Certyfikat LTCA (18).pdf" target="_blank" rel="noopener">Certyfikat LTCA (18)</a></li>
-            <li><a href="./assets/[14B] 2025.02.19 Dyplom ukończenia kursu kadrowo-płacowego .pdf" target="_blank" rel="noopener">Dyplom ukończenia kursu kadrowo-płacowego (19.02.2025)</a></li>
-            <li><a href="./assets/[20B] 2026.08.25 Zaświadczenie SKWP - sygnatariusz.pdf" target="_blank" rel="noopener">Zaświadczenie SKWP — sygnatariusz (25.08.2026)</a></li>
-          </ul>
+          <div class="certificates__carousel" data-certificates-carousel role="region" aria-roledescription="karuzela" aria-label="Certyfikaty">
+            <div class="certificates__slides">
+              <article class="certificates__slide is-active" data-certificate-slide aria-label="1 z 4" aria-roledescription="slajd">
+                <a class="certificates__preview" href="./assets/Kopia Certyfikat LTCA (17).pdf" target="_blank" rel="noopener" aria-label="Otwórz certyfikat LTCA (17)">
+                  <img src="./assets/images/certificate-ltca-17.jpg" alt="Podgląd certyfikatu LTCA (17)">
+                </a>
+                <a href="./assets/Kopia Certyfikat LTCA (17).pdf" target="_blank" rel="noopener">Otwórz certyfikat w nowej karcie</a>
+              </article>
+              <article class="certificates__slide" data-certificate-slide aria-label="2 z 4" aria-roledescription="slajd" aria-hidden="true" hidden>
+                <a class="certificates__preview" href="./assets/Kopia Certyfikat LTCA (18).pdf" target="_blank" rel="noopener" aria-label="Otwórz certyfikat LTCA (18)">
+                  <img src="./assets/images/certificate-ltca-18.jpg" alt="Podgląd certyfikatu LTCA (18)">
+                </a>
+                <a href="./assets/Kopia Certyfikat LTCA (18).pdf" target="_blank" rel="noopener">Otwórz certyfikat w nowej karcie</a>
+              </article>
+              <article class="certificates__slide" data-certificate-slide aria-label="3 z 4" aria-roledescription="slajd" aria-hidden="true" hidden>
+                <a class="certificates__preview" href="./assets/[14B] 2025.02.19 Dyplom ukończenia kursu kadrowo-płacowego .pdf" target="_blank" rel="noopener" aria-label="Otwórz dyplom ukończenia kursu kadrowo-płacowego">
+                  <img src="./assets/images/certificate-kadry-payroll.jpg" alt="Podgląd dyplomu ukończenia kursu kadrowo-płacowego">
+                </a>
+                <a href="./assets/[14B] 2025.02.19 Dyplom ukończenia kursu kadrowo-płacowego .pdf" target="_blank" rel="noopener">Otwórz dyplom w nowej karcie</a>
+              </article>
+              <article class="certificates__slide" data-certificate-slide aria-label="4 z 4" aria-roledescription="slajd" aria-hidden="true" hidden>
+                <a class="certificates__preview" href="./assets/[20B] 2026.08.25 Zaświadczenie SKWP - sygnatariusz.pdf" target="_blank" rel="noopener" aria-label="Otwórz zaświadczenie SKWP — sygnatariusz">
+                  <img src="./assets/images/certificate-skwp.jpg" alt="Podgląd zaświadczenia SKWP — sygnatariusz">
+                </a>
+                <a href="./assets/[20B] 2026.08.25 Zaświadczenie SKWP - sygnatariusz.pdf" target="_blank" rel="noopener">Otwórz zaświadczenie w nowej karcie</a>
+              </article>
+            </div>
+            <div class="certificates__controls" role="group" aria-label="Nawigacja po certyfikatach">
+              <button type="button" data-certificate-previous aria-label="Poprzedni certyfikat">‹</button>
+              <span data-certificate-status aria-live="polite">1 z 4</span>
+              <button type="button" data-certificate-next aria-label="Następny certyfikat">›</button>
+            </div>
+          </div>
         </section>
       </div>
     </section>

@@ -46,3 +46,28 @@ if (aboutCarousel) {
 
   scheduleNextSlide();
 }
+
+const certificatesCarousel = document.querySelector('[data-certificates-carousel]');
+
+if (certificatesCarousel) {
+  const slides = [...certificatesCarousel.querySelectorAll('[data-certificate-slide]')];
+  const previousButton = certificatesCarousel.querySelector('[data-certificate-previous]');
+  const nextButton = certificatesCarousel.querySelector('[data-certificate-next]');
+  const status = certificatesCarousel.querySelector('[data-certificate-status]');
+  let activeSlide = 0;
+
+  const updateSlide = (index) => {
+    activeSlide = (index + slides.length) % slides.length;
+    slides.forEach((slide, slideIndex) => {
+      const isActive = slideIndex === activeSlide;
+      slide.hidden = !isActive;
+      slide.classList.toggle('is-active', isActive);
+      slide.setAttribute('aria-hidden', String(!isActive));
+      slide.setAttribute('aria-label', `${slideIndex + 1} z ${slides.length}`);
+    });
+    status.textContent = `${activeSlide + 1} z ${slides.length}`;
+  };
+
+  previousButton.addEventListener('click', () => updateSlide(activeSlide - 1));
+  nextButton.addEventListener('click', () => updateSlide(activeSlide + 1));
+}
